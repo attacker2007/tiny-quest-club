@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f8f6f0" />
+  <meta name="description" content="Small adventures for ordinary days. Pick a tiny quest, do it your way, and collect a little joy." />
+  <title>Tiny Quest Club — little adventures, lovely days</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Tiny Quest Club home"><span class="brand-mark">✳</span><span>TINY QUEST<br><i>CLUB</i></span></a>
+      <div class="top-note"><span class="live-dot"></span> YOUR DAILY DOSE OF OUT THERE</div>
+      <button class="sound-button" id="soundBtn" aria-label="Toggle sound effects" title="Toggle sound effects">♫ <span id="soundLabel">SOUND OFF</span></button>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow"><span id="todayDate">A GOOD DAY TO BEGIN</span> <span>✷</span></p><h1>Make a little<br><em>story</em> today.</h1><p class="intro">The world is full of side quests.<br>Here’s one with your name on it.</p></div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="art-scribble">go on,<br>then ↗</div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="path"></div><span class="flower flower-a">✿</span><span class="flower flower-b">✿</span><span class="flower flower-c">✿</span><span class="sparkle sparkle-a">✳</span><span class="sparkle sparkle-b">✦</span><span class="art-caption">FIELD NOTES · NO. 001</span></div>
+    </section>
+
+    <div class="section-heading"><span>01 / YOUR QUEST</span><span class="heading-line"></span><span class="tiny-stamp">EST. RIGHT NOW</span></div>
+    <section class="quest-card" id="questCard" aria-live="polite">
+      <div class="quest-top"><span class="category-pill" id="questCategory">✿ THE OUTSIDE</span><span class="quest-number" id="questNumber">QUEST 001</span></div>
+      <div class="quest-body"><div class="quest-icon" id="questIcon">🌼</div><div><h2 id="questTitle">Find a flower. Learn its name.</h2><p id="questDescription">Take the scenic route around the block. Find a flower and say hello to it like you’ve been meaning to.</p><div class="quest-meta"><span>◷ <b id="questTime">10 MIN</b></span><span>◎ <b id="questMood">SOFT & CURIOUS</b></span></div></div></div>
+      <div class="quest-footer"><button class="complete-button" id="completeBtn"><span class="check-icon">✓</span><span id="completeText">QUEST COMPLETE</span></button><button class="reroll-button" id="rerollBtn" title="Try a different quest">↻ <span>ANOTHER QUEST</span></button><button class="share-button" id="shareBtn" title="Share this quest">↗ <span>SHARE</span></button></div>
+    </section>
+
+    <section class="lower-grid">
+      <div class="choose-panel"><div class="section-heading"><span>02 / PICK YOUR VIBE</span><span class="heading-line"></span></div><p class="panel-copy">What kind of day are we having?</p><div class="vibe-list" id="vibeList"><button class="vibe active" data-vibe="any"><span>✳</span> Surprise me <small>the whole world</small></button><button class="vibe" data-vibe="outside"><span>🌱</span> Outside-ish <small>fresh air, etc.</small></button><button class="vibe" data-vibe="creative"><span>✎</span> Make something <small>messy counts</small></button><button class="vibe" data-vibe="kindness"><span>♡</span> Be a human <small>for other humans</small></button><button class="vibe" data-vibe="wonder"><span>☼</span> Get curious <small>ask a question</small></button></div></div>
+      <div class="progress-panel"><div class="section-heading"><span>03 / YOUR LITTLE LEGACY</span><span class="heading-line"></span></div><div class="scoreboard"><div><strong id="totalCount">00</strong><span>QUESTS DONE</span></div><div class="score-divider"></div><div><strong id="streakCount">00</strong><span>DAY STREAK</span></div><div class="badge" id="badge">✳</div></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><p class="progress-note" id="progressNote">Every great story starts with one small thing.</p><div class="recent-heading">RECENTLY UNLOCKED <span>✦</span></div><div class="recent-list" id="recentList"><p class="empty-state">Your adventures will show up here. Go get one. ↗</p></div><button class="reset-button" id="resetBtn">START FRESH ↺</button></div>
+    </section>
+    <footer><span>THE WORLD IS WEIRD. GO LOOK AT IT.</span><span>MADE FOR THE IN-BETWEEN MOMENTS <i>✳</i></span></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
